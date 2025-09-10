@@ -1,2 +1,2 @@
 # coze_app
-coze-oral-practice-app
+1.coze-oral-practice-app
